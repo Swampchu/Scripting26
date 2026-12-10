@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Wacky Story!</title>
+
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/stylesheet.css">
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</head>
+
+<body>
+    <header class="text-center bg-info py-2">
+        <h1>Mad Libs</h1>
+        <h2>A Wacky Story!</h2>
+
+    </header>
+
+    <section>
+        <h2 class="text-center">Instuctions</h2>
+        <div class="text-center container bg-info rounded">
+            <p>In order to "make" your own story you have to fill out the form bellow and then select one of three
+                dragons in the selection. then hit submit and watch the magic happen!</p>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-center"> Please fill this form out first</h2>
+        <div class="container bg-info py-2 rounded">
+            <div class="col-sm-12">
+
+                <form action="javascript:write()">
+                    <div class="row py-2">
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="An Animal" name="animal" id="animal">
+                        </div>
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="A different animal" name="animal2"
+                                id="animal2">
+                        </div>
+                    </div>
+
+                    <div class="row py-2">
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="Another different Animal"
+                                name="animal3" id="animal3">
+                        </div>
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="An item" name="item" id="item">
+                        </div>
+                    </div>
+
+                    <div class="row py-2">
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="A different item" name="item2"
+                                id="item2">
+                        </div>
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="An average place, ex: a gym"
+                                name="place" id="place">
+                        </div>
+                    </div>
+
+                    <div class="row py-2">
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="A different place" name="place2"
+                                id="place2">
+                        </div>
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="A mood, ex: joyfil, angry, etc"
+                                name="mood" id="mood">
+                        </div>
+                    </div>
+
+                    <div class="row py-2">
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="A hobby" name="hobby" id="hobby">
+                        </div>
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="A number" name="num" id="num">
+                        </div>
+                    </div>
+
+                    <div class="row py-2">
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="Food" name="food" id="food">
+                        </div>
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="Different food" name="food2"
+                                id="food2">
+                        </div>
+                    </div>
+
+                    <p class="text-center">Select your favourite Dragon!</p>
+                    <div class="mb-3 text-center">
+                        <input type="radio" id="dragon" name="drag" value="dragon">
+                        <label for="dragon" class="px-3">Dragon</label>
+                    </div>
+
+                    <div class="mb-3 text-center">
+                        <input type="radio" id="catdragon" name="drag" value="cat dragon">
+                        <label for="catdragon" class="px-3">Cat Dragon</label>
+                    </div>
+
+                    <div class="mb-3 text-center">
+                        <input type="radio" id="infernaldragon" name="drag" value="infernal dragon">
+                        <label for="infernaldragon" class="px-3">Infernal Dragon</label>
+                    </div>
+
+                    <div class="d-grid py-2">
+                        <button type="submit" class="btn btn-primary ">Submit</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-center">Your Story!</h2>
+        <div class="container bg-info rounded">
+            <div class="col-sm-12 text-center" id="output">
+                <h2>your story will go here!</h2>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-center">Couse Refection</h2>
+        <div class="container bg-info rounded">
+            <div class="col-sm-12 text-center">
+                <p>The most useful skill that I learned in this Couse was the ability to change the base color of a
+                    bootstrap color (for an example changing the info color to be green instead of blue). I could see
+                    myself using it in a scripting job where I have multiple containers that I need to be a different
+                    color but I don’t want to change all of the containers. The hardest part of this project was making
+                    the mad lib itself. I sometimes have a problem coming up with ideas, this was one of those times. I
+                    just was having trouble figuring out a story that you could change with words. I have improved
+                    significantly from the first assignment; my typing has significantly improved as well. I can now add
+                    columns to better organize the content in the sections. </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-info py-2">
+        <p>Made by Donald Moore</p>
+        <p>Year: 2026</p>
+
+        <a href="https://en.wikipedia.org/wiki/Rainbow">Image origin</a>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
